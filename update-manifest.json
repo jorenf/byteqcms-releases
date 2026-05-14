@@ -1,8 +1,8 @@
-﻿{
-    "version":  "1.1.0",
-    "package_url":  "https://github.com/jorenf/byteqcms-releases/releases/download/v1.1.0/byteqcms-1.1.0.zip",
-    "checksum_sha256":  "90eebb642639d50b845bd9553f33bd59d866585082eabacc3a1f924ca594a387",
+{
+    "version":  "1.1.2",
+    "package_url":  "https://github.com/jorenf/byteqcms-releases/releases/download/v1.1.2/byteqcms-1.1.2.zip",
+    "checksum_sha256":  "1a65df1dbfc9d43a3082a70fecf9a967628bd46caf5c3f2ccde050094d1f84c0",
     "notes":  [
-                  "Release 1.1.0"
+                  "Release 1.1.2"
               ]
 }
